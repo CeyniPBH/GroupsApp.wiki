@@ -8,4 +8,4 @@ We have three base diagrams that show the architecture, the data modeling, and t
 <img width="1145" height="712" alt="image" src="https://github.com/user-attachments/assets/c7721368-46b6-4be9-a7ea-048212b5414d" />
 
 ### Database structure Diagram.
-<img width="711" height="760" alt="image" src="https://github.com/user-attachments/assets/d4b1cf75-8c4a-4dbf-8eb0-27b42f942943" />
+<img width="703" height="754" alt="image" src="https://github.com/user-attachments/assets/1a14fa34-28d4-4f4c-aeee-1413d769332f" />

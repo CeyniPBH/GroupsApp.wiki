@@ -9,7 +9,7 @@
  - `index.html` — Root HTML page.
  - `nginx.conf` — NGINX configuration for production or container hosting.
 
-## Main Files.
+# Main Files.
 1. `public` — Static assest served by Vite at runtime.
 2. `src` — Main frontend application source code.
 3. `App.tsx` — Main app component and route definitions.

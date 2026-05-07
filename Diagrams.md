@@ -1,5 +1,4 @@
 
-## Diagramas del proyecto.
 We have three base diagrams that show the architecture, the data modeling, and the main processes of the web application.
 
 ### Distributed System Diagram
